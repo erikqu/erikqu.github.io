@@ -655,7 +655,7 @@ body:before {
   white-space: nowrap;
 }
 .wizard {
-  width: clamp(49px, 4.6vw, 62px);
+  width: clamp(76px, 7.3vw, 98px);
   height: auto;
   mix-blend-mode: multiply;
 }
@@ -664,6 +664,6 @@ body:before {
     font-size: min(7.65vw, 30px);
   }
   .wizard {
-    width: 12.7vw;
+    width: 20vw;
   }
 }
