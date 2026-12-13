@@ -1,90 +1,277 @@
-<!DOCTYPE html>
+<!doctype html>
+
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Erik Quintanilla</title>
-    <meta name="description" content="Erik Quintanilla, co-founder and CTO at Refresh (YC P25). Building data pipelines, benchmarks, and environments for coding and computer-use agents.">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/home.css">
-</head>
-<body class="home">
-    <header class="profile">
-        <h1>Erik Quintanilla</h1>
-        <p class="pronunciation"><small>EH-rik · keen-tuh-NEE-yah</small></p>
-        <nav class="links" aria-label="Find me online">
-            <a href="https://www.linkedin.com/in/erikquintanilla">LinkedIn</a>
-            <a href="https://x.com/erikqu_">Twitter</a>
-            <a href="https://github.com/erikqu">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=w8CvMUcAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
-        </nav>
-    </header>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      property="og:image:alt"
+      content="Erik Quintanilla, MTS @ Abundant | ex-YC, beside a blue watercolor wizard at a computer."
+    />
+    <title>Erik Quintanilla — MTS @ Abundant | ex-YC</title>
+    <meta
+      content="Erik Quintanilla — MTS @ Abundant | ex-YC. San Francisco, CA."
+      name="description"
+    />
+    <meta
+      content="Erik Quintanilla — MTS @ Abundant | ex-YC"
+      property="og:title"
+    />
+    <meta
+      content="https://ehq.so/assets/home/index-card.png"
+      property="og:image"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      name="twitter:image"
+      content="https://ehq.so/assets/home/index-card.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/home/favicon.png"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/home/wizard.svg" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/home/touch-icon.png"
+    />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="assets/home/rare.css" rel="stylesheet" />
+    <link href="css/home.css" rel="stylesheet" />
+  </head>
+  <body>
     <main>
-        <div class="intro">
-            <p class="intro-lead">I&rsquo;m co-founder and CTO at <a href="https://refresh.dev">Refresh</a> (YC P25), building RL environments for coding and computer use.</p>
-            <p class="location">Based in San Francisco, CA.</p>
+      <div class="profile">
+        <div id="intro">
+          <h1 title="EH-rik · keen-tuh-NEE-yah">
+            <img
+              class="wizard"
+              src="assets/home/wizard.png"
+              alt=""
+              width="62"
+              height="62"
+            />
+            Erik Quintanilla
+          </h1>
+          <nav aria-label="Find me online" class="links">
+            <a
+              aria-label="LinkedIn"
+              href="https://www.linkedin.com/in/erikquintanilla"
+              title="LinkedIn"
+              ><svg
+                aria-hidden="true"
+                fill="currentColor"
+                height="17"
+                viewbox="0 0 24 24"
+                width="17"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                ></path></svg
+              ><span>LinkedIn</span></a
+            >
+            <a aria-label="Twitter" href="https://x.com/erikqu_" title="Twitter"
+              ><svg
+                aria-hidden="true"
+                fill="currentColor"
+                height="17"
+                viewbox="0 0 24 24"
+                width="17"
+              >
+                <path
+                  d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"
+                ></path></svg
+              ><span>Twitter</span></a
+            >
+            <a
+              aria-label="GitHub"
+              href="https://github.com/erikqu"
+              title="GitHub"
+              ><svg
+                aria-hidden="true"
+                fill="currentColor"
+                height="17"
+                viewbox="0 0 24 24"
+                width="17"
+              >
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                ></path></svg
+              ><span>GitHub</span></a
+            >
+            <a
+              aria-label="Google Scholar"
+              href="https://scholar.google.com/citations?user=w8CvMUcAAAAJ&amp;hl=en&amp;oi=ao"
+              title="Google Scholar"
+              ><svg
+                aria-hidden="true"
+                fill="currentColor"
+                height="17"
+                viewbox="0 0 24 24"
+                width="17"
+              >
+                <path
+                  d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"
+                ></path></svg
+              ><span>Google Scholar</span></a
+            >
+            <span class="place"
+              >San Francisco<span
+                id="clock"
+                aria-label="San Francisco local time"
+              ></span
+            ></span>
+          </nav>
+          <p>MTS @ <a href="https://abundant.ai">Abundant</a> | ex-YC</p>
         </div>
-
-        <section id="work" aria-labelledby="work-heading">
-            <h2 id="work-heading">Selected work</h2>
-            <ul class="entry-list">
-                <li>
-                    <div class="entry-heading">
-                        <h3><a href="https://refresh.dev/blog/blenderbench">BlenderBench</a></h3>
-                        <span class="contribution">Creator</span>
-                    </div>
-                    <p>A benchmark for agents working in Blender, from modeling and lighting to rigging, animation, and simulation.</p>
-                </li>
-                <li>
-                    <div class="entry-heading">
-                        <h3><a href="https://www.swe-marathon.org/">SWE-Marathon</a></h3>
-                        <span class="contribution">Co-author</span>
-                    </div>
-                    <p>A benchmark for evaluating agents on ultra-long-horizon software engineering work.</p>
-                </li>
-                <li>
-                    <div class="entry-heading">
-                        <h3><a href="https://github.com/harbor-framework/harbor/pull/1572">computer-1</a></h3>
-                        <span class="contribution">Creator</span>
-                    </div>
-                    <p>A model-agnostic computer-use harness inside <a href="https://github.com/laude-institute/harbor">Harbor</a>.</p>
-                </li>
-                <li>
-                    <div class="entry-heading">
-                        <h3><a href="https://github.com/erikqu/workbench-cli">Workbench CLI</a></h3>
-                    </div>
-                    <p>A TUI for managing coding agents in tmux.</p>
-                </li>
-            </ul>
-        </section>
-
-        <section id="background" aria-labelledby="background-heading">
-            <h2 id="background-heading">Background</h2>
-            <p>Before Refresh, I was lead MLE at LynkAI, working on large-scale voice data and models, and an early engineer at <a href="https://www.superdial.com/">Superdial</a>, working on IVR navigation and evals around medical phone calls using GPT 3.5 Turbo.</p>
-            <p>Earlier, I worked on large-scale data at Capital One and scraping at Amazon, where I submitted a patent in 2021 on automatically generating scrapers.</p>
-            <p>My research focused on GAN-based user preference modeling and cross-view synthesis (<a href="https://arxiv.org/abs/2004.00698">ACM-MM &rsquo;20</a>, <a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5775_ECCV_2020_paper.php">ECCV &rsquo;20</a>).</p>
-        </section>
-
-        <section id="college" aria-labelledby="college-heading">
-            <h2 id="college-heading">College projects &amp; competitions</h2>
-            <p>In college, I worked on financial modeling through the Citadel Aperture program and competed on <a href="https://numer.ai/starq">Numerai</a> (2&times; Gold, 99th percentile; 5&times; Silver in Numerai Fund&rsquo;s Weekly AI/ML Competition). I also worked on adversarial synthetic data generation extensively for the Numerai competition.</p>
-            <p>I won hackathons hosted at UChicago, Vanderbilt, and Amazon.</p>
-        </section>
-
-        <section id="writing" aria-labelledby="writing-heading">
-            <h2 id="writing-heading">Writing</h2>
-            <ul class="entry-list">
-                <li>
-                    <h3><a href="posts/log-mel-non-identity.html">You Can&rsquo;t Round-Trip Audio Through Log-Mel</a></h3>
-                    <p>Why audio to mel to audio is lossy, why vocoders exist, and when the gap matters.</p>
-                </li>
-                <li>
-                    <h3><a href="posts/recoverable-before-readable.html">Recoverable Before Readable</a></h3>
-                    <p>Reading transformer residual streams as trajectories to catch jailbreaks early, audit interpretability probes, and watch decisions form (Qwen3.5-2B).</p>
-                </li>
-            </ul>
-        </section>
+        <div id="activity"></div>
+      </div>
+      <section aria-labelledby="work-heading" id="work">
+        <div class="work-head">
+          <div id="folder"></div>
+          <h2 id="work-heading">Selected work</h2>
+        </div>
+        <div id="archive"></div>
+        <ul class="entry-list">
+          <li data-index="0">
+            <span class="ink" aria-hidden="true"></span>
+            <div class="entry-heading">
+              <h3>
+                <a
+                  href="https://refresh.dev/blog/blenderbench"
+                  rel="noopener"
+                  target="_blank"
+                  >BlenderBench</a
+                >
+              </h3>
+              <span class="contribution">Creator</span>
+            </div>
+            <p>
+              A benchmark for agents working in Blender, from modeling and
+              lighting to rigging, animation, and simulation.
+            </p>
+          </li>
+          <li data-index="1">
+            <span class="ink" aria-hidden="true"></span>
+            <div class="entry-heading">
+              <h3>
+                <a
+                  href="https://www.swe-marathon.org/"
+                  rel="noopener"
+                  target="_blank"
+                  >SWE-Marathon</a
+                >
+              </h3>
+              <span class="contribution">Co-author</span>
+            </div>
+            <p>
+              A benchmark for evaluating agents on ultra-long-horizon software
+              engineering work.
+            </p>
+          </li>
+          <li data-index="2">
+            <span class="ink" aria-hidden="true"></span>
+            <div class="entry-heading">
+              <h3>
+                <a
+                  href="https://github.com/harbor-framework/harbor/pull/1572"
+                  rel="noopener"
+                  target="_blank"
+                  >computer-1</a
+                >
+              </h3>
+              <span class="contribution">Creator</span>
+            </div>
+            <p>
+              A model-agnostic computer-use harness inside
+              <a href="https://github.com/laude-institute/harbor">Harbor</a>.
+            </p>
+          </li>
+          <li data-index="3">
+            <span class="ink" aria-hidden="true"></span>
+            <div class="entry-heading">
+              <h3>
+                <a
+                  href="https://github.com/erikqu/workbench-cli"
+                  rel="noopener"
+                  target="_blank"
+                  >Workbench CLI</a
+                >
+              </h3>
+            </div>
+            <p>A TUI for managing coding agents in tmux.</p>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="background-heading" id="background">
+        <h2 id="background-heading">Background</h2>
+        <p>
+          I was lead MLE at LynkAI, working on large-scale voice data and
+          models, and an early engineer at
+          <a href="https://www.superdial.com/">Superdial</a>, working on IVR
+          navigation and evals around medical phone calls using GPT 3.5 Turbo.
+        </p>
+        <p>
+          Earlier, I worked on large-scale data at Capital One and scraping at
+          Amazon, where I submitted a patent in 2021 on automatically generating
+          scrapers.
+        </p>
+        <p>
+          My research focused on GAN-based user preference modeling and
+          cross-view synthesis (<a href="https://arxiv.org/abs/2004.00698"
+            >ACM-MM ’20</a
+          >,
+          <a
+            href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5775_ECCV_2020_paper.php"
+            >ECCV ’20</a
+          >).
+        </p>
+      </section>
+      <section aria-labelledby="college-heading" id="college">
+        <h2 id="college-heading">College projects &amp; competitions</h2>
+        <p>
+          In college, I worked on financial modeling through the Citadel
+          Aperture program and competed on
+          <a href="https://numer.ai/starq">Numerai</a> (2× Gold, 99th
+          percentile; 5× Silver in Numerai Fund’s Weekly AI/ML Competition). I
+          also worked on adversarial synthetic data generation extensively for
+          the Numerai competition.
+        </p>
+        <p>I won hackathons hosted at UChicago, Vanderbilt, and Amazon.</p>
+      </section>
     </main>
-</body>
+    <svg aria-hidden="true" width="0" height="0" style="position: absolute">
+      <defs>
+        <filter id="cobalt" color-interpolation-filters="sRGB">
+          <feColorMatrix
+            type="matrix"
+            values=".23 .69 .08 0 0  .23 .69 .08 0 0  .23 .69 .08 0 0  0 0 0 1 0"
+          />
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues=".04 .12 .39 .76 .98" />
+            <feFuncG type="table" tableValues=".12 .27 .55 .84 .98" />
+            <feFuncB type="table" tableValues=".60 .84 .96 1 1" />
+          </feComponentTransfer>
+        </filter>
+      </defs>
+    </svg>
+    <div class="scenery" aria-hidden="true">
+      <img class="bay wash" src="assets/home/bay.png" alt="" />
+    </div>
+    <img
+      class="bay color"
+      src="assets/home/bay.png"
+      width="2172"
+      height="724"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      alt="A sunset over San Francisco Bay, with the Golden Gate Bridge, cobalt water and orange poppies."
+    />
+    <script defer src="assets/home/ui.js"></script>
+  </body>
 </html>
